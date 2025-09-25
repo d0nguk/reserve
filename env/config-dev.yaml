@@ -1,0 +1,10 @@
+common:
+  env: dev
+  port: 7199
+database:
+  host: "mongodb://localhost:27017/"
+  name: "reserve"
+  option: ""
+token:
+  expired: 144
+  secret: e8Cz1kvixemMQ1OLAsdSRFPYclTMfHoM
